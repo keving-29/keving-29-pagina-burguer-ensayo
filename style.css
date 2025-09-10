@@ -1,0 +1,307 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0F0F0F;
+    color: #f6f6f6;
+    font-family: "Nunito", sans-serif;
+}
+.header {
+    padding: 2% 5%;
+    width: 100%;
+}
+
+.header__nav {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap; /* permite que baje si no cabe */
+    justify-content: center;
+}
+
+.botones__menu {
+    font-family: "Epunda Slab", serif;
+    font-size: 1.2rem;
+    text-decoration: none;
+    border: 3px double #44444E;
+    border-radius: 10px;
+    padding: 8px 12px;
+    color: #f6f6f6;
+    transition: all 0.3s ease;
+}
+.botones__menu:hover {
+    background-color: #948979;
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+.catalogo{
+    padding: 5% 15%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+}
+.catalogo__productos{
+    width: 50%;
+    gap: 40px;
+}
+.titulo__productos{
+    font-size: 1.6rem;
+    font-family: "Josefin Sans", sans-serif;
+    margin-bottom: 2rem;
+    
+}
+.texto__productos{
+    font-size: 1.2rem;
+    font-family: "Nunito", sans-serif;
+    margin-bottom: 2rem;
+}
+.catalogo {
+    padding: 5% 10%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.producto {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 2rem;
+    flex-direction: row; /* en PC imagen y texto lado a lado */
+}
+
+.producto__imagen {
+    width: 550px;
+    height: 250px;
+    border-radius: 15px;
+    border: 4px solid #948979;
+    object-fit: cover;
+}
+
+.producto__info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.producto__nombre{
+    font-size: 1.4rem;
+    font-family: "Epunda Slab", serif;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+.producto__ingredientes{
+    font-size: 1.2rem;
+    font-family: "Nunito", sans-serif;
+    margin-bottom: 20px;
+    white-space: nowrap;
+
+}
+.producto__precio{
+    font-size: 1.4rem;
+    font-family: "Nunito", sans-serif;
+    border: 4px double #1E201E;
+    border-radius: 10px;
+    padding: 10px 10px;
+    width: fit-content;
+    text-align: center;
+    padding: 4px;
+}
+.producto__precio:hover{
+    background-color: #8E1616;           
+    transform: scale(1.05);                   
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);   
+}
+.resalto__titulo{
+    color: #8E1616;
+}
+.hero{
+    position: relative;
+    width: 100%;
+    height: 100%; /* ocupa toda la pantalla */
+    overflow: hidden;
+}
+.video__fondo{
+    position: fixed;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    z-index: -1;
+}
+.contenido{
+    color: #f6f6f6;
+}
+/* FORMULARIO DE RESERVAS */
+.form__reserva {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background: rgba(20, 20, 20, 0.9);
+    padding: 30px;
+    border-radius: 15px;
+    border: 2px solid #948979;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+    width: 100%;
+    max-width: 500px;
+    margin: auto;
+}
+
+.form__reserva label {
+    font-size: 1.1rem;
+    font-family: "Nunito", sans-serif;
+    margin-bottom: 5px;
+    color: #f6f6f6;
+}
+
+.form__reserva input {
+    padding: 10px;
+    font-size: 1rem;
+    border: 2px solid #948979;
+    border-radius: 10px;
+    background-color: #1a1a1a;
+    color: #f6f6f6;
+}
+
+.form__reserva input:focus {
+    outline: none;
+    border-color: #22D4FD;
+    box-shadow: 0 0 10px #22D4FD;
+}
+
+.btn__reserva {
+    padding: 12px;
+    font-size: 1.2rem;
+    font-family: "Josefin Sans", sans-serif;
+    background-color: #948979;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.3s;
+}
+
+.btn__reserva:hover {
+    background-color: #22D4FD;
+    transform: scale(1.05);
+}
+.hero__vino{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+.imagen__vino{
+    position: fixed;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    z-index: -1;
+}
+/* MENSAJE DE CONFIRMACIÓN */
+.mensaje__reserva {
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    text-align: center;
+    background-color: rgba(148, 137, 121, 0.2);
+    border: 2px solid #22D4FD;
+    color: #22D4FD;
+    font-family: "Nunito", sans-serif;
+}
+/* parte de sobre nosotros*/
+.imagenes__redes{
+    width: 30px;
+    height: 30px;
+}
+.redes__sociales{
+    display: flex;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+.botones__redes{
+    font-size: 1rem;
+    font-family: "Nunito", sans-serif;
+    font-weight: 600;
+    color: #f6f6f6;
+    border: 4px double #f6f6f6;
+    border-radius: 10px;
+    text-decoration: none;
+    display: inline-block;
+    padding: 15px;
+    text-align: center;
+    white-space: nowrap;
+}
+.botones__redes:hover{
+    background-color: #948979;           
+    transform: scale(1.05);                   
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);   
+}
+.mapa{
+    width: 100%;
+    height: 300px;
+    border: none;
+    border-radius: 15px;
+}
+/* Tablets (hasta 1024px) */
+@media (max-width: 1024px) {
+    .producto__imagen {
+        width: 100%; 
+        height: auto;
+    }
+
+    .catalogo {
+        padding: 5%;
+    }
+
+    .header__nav {
+        gap: 20px;
+    }
+}
+
+/* Celulares (hasta 768px) */
+@media (max-width: 768px) {
+    .producto {
+        flex-direction: column; /* imagen arriba, texto abajo */
+        align-items: flex-start; /* mantiene alineación a la izquierda */
+        gap: 20px;
+    }
+
+    .producto__imagen {
+        width: 100%;
+        height: auto;
+    }
+
+    .producto__info {
+        width: 100%;
+    }
+
+    .titulo__productos, 
+    .texto__productos {
+        text-align: left;
+    }
+
+    .botones__menu {
+        font-size: 1rem;
+        padding: 6px 10px;
+    }
+
+    .redes__sociales {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .mapa {
+        width: 100%;
+        height: 250px;
+    }
+}

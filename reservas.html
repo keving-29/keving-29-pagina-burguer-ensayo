@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Hamburguesas-Mar</title>
+</head>
+<body>
+    <header class="header">
+        <nav class="header__nav">
+            <a class="botones__menu" href="index.html">Home</a>
+            <a class="botones__menu" href="promociones.html">Promociones</a>
+            <a class="botones__menu" href="reservas.html">Reservas</a>
+            <a class="botones__menu" href="sobrenos.html">Sobre Nosotros</a>
+        </nav>
+    </header>
+    <div class="hero__vino">
+        <img class="imagen__vino" src="imgenes/imagen-fondo-reserva.jpg" alt="foto del vino">
+    </div>
+    <main class="catalogo">
+        <section class="catalogo__productos">
+            <h1 class="titulo__productos">NO OLVIDES RESERVAR!</h1>
+            <p class="texto__productos">En <strong class="resalto__titulo">¡HAMBURGUESERIA-MAR!</strong> transformamos cada visita en una
+                experiencia inolvidable.
+                Nuestro ambiente, el cuidado en cada detalle y la calidad de nuestros sabores están pensados para
+                quienes buscan más que una comida, buscan un momento especial.
+
+                Anticípate y asegura tu mesa. Tu espacio exclusivo ya te está esperando.
+            </p>
+            <form id="form-reserva" class="form__reserva" action="https://formspree.io/f/xvgbvovn" method="POST">
+                <label for="nombre">Nombre del titular:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" required>
+
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono" required>
+
+                <label for="fecha">Fecha de la reserva:</label>
+                <input type="date" id="fecha" name="fecha" required>
+
+                <label for="hora">Hora:</label>
+                <input type="time" id="hora" name="hora" required>
+
+                <label for="personas">Número de personas:</label>
+                <input type="number" id="personas" name="personas" min="1" max="20" required>
+
+                <button type="submit" class="btn__reserva">Reservar</button>
+            </form>
+
+            <!-- Mensaje de confirmación -->
+            <div id="mensaje-confirmacion" class="mensaje__reserva"></div>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+
+</html>
